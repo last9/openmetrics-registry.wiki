@@ -40,11 +40,11 @@ stringData:
 ```
 - Create the namespace for openmetrics-exporter using
 ```
-Kubectl create ns ome
+kubectl create ns ome
 ```
 - Deploy openmetrics-exporter on Kubernetes cluster using
 ```
-Kubectl apply -f ome_secrets.yaml -f ome_data.yaml -f ome.yaml -n ome
+kubectl apply -f ome_secrets.yaml -f ome_data.yaml -f ome.yaml -n ome
 ```
 - Now Plug these metrics into any Openmetrics receiver like Prometheus and Done! 
 
