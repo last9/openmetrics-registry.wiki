@@ -1,8 +1,8 @@
 ## Docker-compose
 - Create a new repository or local directory where you will be keeping your extended blocks for modules. 
 - Openmetrics-exporter needs json file with values of resource identifiers for each resource you want to observe. 
-- We have provided a sample script which generates this json file for `RDS` [here]().
-- Write a script, test if you are getting expected outcomes. You can find which resource identifier you need to use for every module [here](). 
+- We have provided a sample script which generates this json file for `RDS` [here](https://github.com/last9/openmetrics-registry/blob/master/sample/iox/json-maker.sh).
+- Write a script, test if you are getting expected outcomes. You can find which resource identifier you need to use for every module [here](https://github.com/last9/openmetrics-registry/wiki#modules). 
 - Add your credentials and secrets in `openmetrics_exporter.env` file so docker-compose can use those. 
 - And that's it, we are ready to start. 
 - Now run, 
@@ -14,7 +14,7 @@ docker-compose up openmetrics-exporter
 
 ## Kubernetes
 - There are two files in Kubernetes directory, `ome.yaml` and a configmap generator script. 
-- All of your [hcl extended blocks]() should be in the openmetrics-exporter directory along with kubernetes directory. 
+- All of your [hcl extended blocks](https://github.com/last9/openmetrics-registry/blob/master/sample/iox/rds.hcl) should be in the openmetrics-exporter directory along with kubernetes directory. 
 - You can generate `ome_data.yaml` that has configmaps for all the extended blocks using:
 ```
 cd k8s
